@@ -1,0 +1,67 @@
+/* style.css - Kanban Login */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+h1, h2 {
+    color: #333;
+}
+form {
+    margin-bottom: 20px;
+}
+input, select {
+    padding: 8px;
+    margin: 6px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056b3;
+}
+.kanban {
+    display: flex;
+    gap: 20px;
+}
+.kanban-column {
+    flex: 1;
+    background: #e9ecef;
+    border-radius: 6px;
+    padding: 10px;
+}
+.task {
+    background: #fff;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+}
+.error {
+    color: #d9534f;
+    margin-bottom: 10px;
+}
+.success {
+    color: #28a745;
+    margin-bottom: 10px;
+}
+.logout {
+    float: right;
+    margin-top: -40px;
+}
